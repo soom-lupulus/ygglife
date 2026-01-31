@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conway's Game of Life - TS + Canvas</title>
+    <link rel="stylesheet" href="./app.css" />
+    <link rel="icon" href="./favicon.ico" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@shoelace-style/shoelace@2.20.1/cdn/themes/light.css" />
+    <script type="module"
+        src="https://cdn.jsdelivr.net/npm/@shoelace-style/shoelace@2.20.1/cdn/shoelace-autoloader.js"></script>
+
+</head>
+
+<body>
+    <script type="module" src="./app.ts"></script>
+    <h1> Conway's Game of Life </h1>
+    <div id="info">
+        <span>当前迭代：</span>
+        <span id="generation_num">0</span>
+    </div>
+    <canvas id="game"></canvas>
+    <div class="controls">
+        <sl-button id="start" variant="success">▶️ Start</sl-button>
+        <sl-button id="stop" variant="danger">⏹️ Stop</sl-button>
+        <sl-button id="reset" variant="neutral">🔄 Random</sl-button>
+        <sl-button id="clear" variant="danger">🗑️ Clear</sl-button>
+    </div>
+    <p>Click on cells to toggle them!</p>
+</body>
+
+</html>

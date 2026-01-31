@@ -1,0 +1,9 @@
+{
+	"devDependencies": {
+		"parcel": "^2.16.3"
+	},
+	"scripts": {
+		"dev": "pnpm parcel src/index.html"
+	},
+	"source": "src/index.ts"
+}
